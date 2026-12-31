@@ -53,3 +53,17 @@ The questionnaire includes information about:
 - SciPy
 - Scikit-learn
 - Jupyter Notebook
+
+
+## Exploring the survey
+
+[View the charts and Python code](EDA.ipynb) · [See the response counts](flavor_counts.csv)
+
+More people in the mint group said they would try a new flavor. That group was nearly twice as large, though, so I compared the percentage within each group.
+
+| Favorite flavor | Probably or definitely | Share |
+| --- | ---: | ---: |
+| Mint | 114 of 310 | 36.8% |
+| Fruit | 66 of 159 | 41.5% |
+
+The fruit group was **4.7 percentage points higher** in this sample. Excluding undecided responses widened the gap to 5.9 points. Both comparisons measure what people said they would try. The next step is to check how much uncertainty surrounds the gap.
