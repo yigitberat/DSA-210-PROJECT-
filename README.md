@@ -24,9 +24,9 @@ Are consumers who prefer fruit-flavored chewing gum more likely to try newly int
 
 I expect consumers who prefer fruit-flavored gum to be more open to trying new flavors.
 
-## Data Source
+## How I Collected the Data
 
-The dataset consists of 566 responses collected through a survey that I personally conducted on chewing gum consumption habits in Türkiye.
+I collected all 566 responses myself, one participant at a time, for my survey on chewing gum habits in Türkiye. For part of the fieldwork, I approached people on the street and asked them the survey questions face to face.
 
 The questionnaire includes information about:
 
